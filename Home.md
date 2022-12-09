@@ -1,0 +1,6 @@
+BIENVENIDOS SEAN
+
+Welcome to the TECAFT wiki!
+
+
+TECAFT
