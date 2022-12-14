@@ -12,4 +12,5 @@
 ## [Requisitos Funcionales ](https://github.com/SistemasTecTlaxiaco/TECAFT/wiki/Requisitos-funcionales)
 ## [casos de uso](https://github.com/SistemasTecTlaxiaco/TECAFT/wiki/Casos-de-uso)
 ## [Requisitos No Funcionales ](https://github.com/SistemasTecTlaxiaco/TECAFT/wiki/Requisitos-no-funcionales)
+## [Matriz de rastreabilidad objetivos requisitos](https://github.com/SistemasTecTlaxiaco/TECAFT/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 ## [conclusion](https://github.com/SistemasTecTlaxiaco/TECAFT/wiki/conclusi%C3%B3n)
